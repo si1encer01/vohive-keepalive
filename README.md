@@ -237,4 +237,4 @@ python3 -m unittest discover -v
 
 ## 许可证
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)

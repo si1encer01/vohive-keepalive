@@ -237,4 +237,4 @@ When run as a normal user, the root-only interface-binding test is skipped. When
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
